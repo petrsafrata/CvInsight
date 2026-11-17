@@ -7,6 +7,8 @@
 ![OpenAI](https://img.shields.io/badge/AI-OpenAI_Responses_API-412991?logo=openai&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)
 ![API](https://img.shields.io/badge/API-OpenAPI-85EA2D?logo=swagger&logoColor=black)
+[![CI + Auto Release](https://github.com/petrsafrata/CvInsight/actions/workflows/ci-release.yml/badge.svg)](https://github.com/petrsafrata/CvInsight/actions/workflows/ci-release.yml)
+[![Publish Backend Docker Image](https://github.com/petrsafrata/CvInsight/actions/workflows/ghcr-deploy.yml/badge.svg)](https://github.com/petrsafrata/CvInsight/actions/workflows/ghcr-deploy.yml)
 ![License](https://img.shields.io/badge/License-Apache_2.0-blue?logo=apache&logoColor=white)
 
 ---
